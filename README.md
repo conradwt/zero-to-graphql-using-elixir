@@ -6,7 +6,7 @@ The purpose of this example is to provide details as to how one would go about u
 
 ## Software requirements
 
-- Elixir 1.20.4 or newer
+- Elixir 1.20.5 or newer
 
 - Erlang 29.1.2 or newer
 
